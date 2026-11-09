@@ -26,4 +26,4 @@
 
 **Daily, with descriptions and closed jobs:** this file is one day from [Career Site Jobs](https://apify.com/trap_check/career-site-jobs), which checks nearly 30,000 companies on 10 job systems (this sample covers 8; iCIMS and BambooHR are included too) every day and returns new and closed jobs as a daily feed, $3 per 1,000 jobs. Ready-made searches: [remote software jobs with pay](https://apify.com/trap_check/career-site-jobs/examples/remote-software-engineer-jobs-salary), [nurse jobs this week](https://apify.com/trap_check/career-site-jobs/examples/nurse-jobs-posted-this-week), [daily new-jobs feed](https://apify.com/trap_check/career-site-jobs/examples/daily-new-jobs-feed).
 
-**Use:** free to use for research, testing and demos. Job content belongs to each employer.
+**License:** this compilation is [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): use it for anything, credit "Career Site Jobs". Job content belongs to each employer.
